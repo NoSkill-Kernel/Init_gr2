@@ -2,7 +2,7 @@
 
 ## 1. Purpose
 
-This document records the chronological development of Init_gr2 and the subsequent defensive investigation.
+This document records the known development history of Init_gr2 and the subsequent defensive investigation.
 
 ## 2. Timeline
 
@@ -19,15 +19,15 @@ This document records the chronological development of Init_gr2 and the subseque
 **Project:** Init_gr2
 
 - Init_gr used as the original reference.
-- Structural modifications introduced.
-- New project organization established.
+- Structural differences identified for further examination.
+- Changes to project organization documented.
 
 ### Phase 3 — Security Concerns
 
 - Unexpected modifications identified.
 - Potentially malicious code structures observed.
 - Trustworthiness reassessed.
-- Artifact classified as untrusted.
+- Artifact classified as untrusted pending further investigation.
 
 ### Phase 4 — Defensive Investigation
 
@@ -49,8 +49,10 @@ Dates and events must be updated only when supported by available records.
 
 Undated events must not be assigned invented timestamps.
 
+Unverified events must remain clearly identified as unconfirmed or under investigation.
+
 ## 4. Current Status
 
-**Research phase:** Defensive investigation  
+**Research phase:** Defensive Investigation  
 **Documentation:** Ongoing  
-**Distribution:** Restricted
+**Public Distribution:** Documentation Only
