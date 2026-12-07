@@ -11,7 +11,7 @@
 
 ## Overview
 
-Init_gr2 is a research framework derived from the original Init_gr project. Throughout its development, the framework underwent significant structural modifications and potentially malicious mutations.
+Init_gr2 is a research framework derived from the original Init_gr project. Throughout its development, the framework underwent significant structural modifications, including changes suspected of introducing potentially malicious functionality.
 
 This project documents its evolution, investigates suspicious modifications, and studies their implications from a cybersecurity perspective.
 
