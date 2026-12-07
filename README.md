@@ -43,7 +43,22 @@ The initial public documentation release of Init_gr2 is available.
 
 - [View Release v1.0.0](https://github.com/NoSkill-Kernel/Init_gr2/releases/tag/v1.0.0)
 
-This release contains documentation only. No source code, executables, or potentially malicious samples are distributed.
+This release contains documentation only. No source code, executables, or potentially malicious samples are distributed. 
+
+
+## Documentation
+
+The complete technical documentation is available in the [`docs/`](./docs/README.md) directory.
+
+It includes:
+
+- Technical architecture and project structure.
+- Defensive security analysis and risk assessment.
+- Research methodology and evidence records.
+- Investigation status and technical observations.
+- Mitigation measures and research limitations.
+
+[Explore the Technical Documentation](./docs/README.md)
 
 
 
