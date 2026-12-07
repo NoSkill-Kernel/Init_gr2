@@ -11,7 +11,8 @@ The investigation focuses on differences between Init_gr and Init_gr2, with part
 ## 3. Observation Categories
 
 ### 3.1 Architecture
-Record documented changes in the framework's overall organization.
+
+Record documented changes in the framework's overall organization. Distinguish verified structural differences from suspected modifications.
 
 ### 3.2 Code Integrity
 Record unexpected modifications and discrepancies between available versions.
@@ -46,4 +47,4 @@ Observations must be separated from conclusions. No behavior should be classifie
 
 **Technical observations:** Ongoing  
 **Verification:** Pending  
-**Distribution:** Restricted
+**Distribution:** Documentation Only
