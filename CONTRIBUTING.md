@@ -14,6 +14,8 @@ Contributions are limited to:
 - Evidence classification and organization.
 - Corrections to existing documentation.
 - Security recommendations and mitigation strategies.
+- Documentation-only pull requests.
+- Sanitized research notes that do not expose sensitive information or executable payloads.
 
 ## 2. Prohibited Contributions
 
@@ -43,6 +45,8 @@ Contributors must never upload:
 - Sensitive organizational information.
 - Personal data without authorization.
 - Operational credentials or confidential configurations.
+-  Sanitize research evidence before publication.
+- Remove secrets, personal identifiers, internal addresses, and confidential organizational details from submitted materials.
 
 Potentially malicious files must remain isolated and must not be distributed through this repository.
 
