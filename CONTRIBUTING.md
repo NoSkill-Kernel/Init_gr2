@@ -45,8 +45,10 @@ Contributors must never upload:
 - Sensitive organizational information.
 - Personal data without authorization.
 - Operational credentials or confidential configurations.
--  Sanitize research evidence before publication.
-- Remove secrets, personal identifiers, internal addresses, and confidential organizational details from submitted materials.
+
+All research evidence must be sanitized before publication.
+
+Remove secrets, personal identifiers, internal addresses, and confidential organizational details from submitted materials.
 
 Potentially malicious files must remain isolated and must not be distributed through this repository.
 
