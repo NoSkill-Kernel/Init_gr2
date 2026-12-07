@@ -2,48 +2,47 @@
 
 ## 1. Overview
 
-Init_gr2 is a modified framework derived from the original Init_gr security research tool. Its architecture is under defensive investigation due to significant structural modifications and potentially malicious functionality.
+Init_gr2 is a framework derived from the original Init_gr security research tool.
 
-## 2. Architectural Components
+Its documented prototype, identified as version 2.0, presents multiple security-related modules, including capabilities associated with data exfiltration, vulnerability assessment, social engineering, post-exploitation, ransomware, and distributed denial-of-service (DDoS).
 
-The following components were identified in the documented prototype:
+The framework is classified as an untrusted research artifact under defensive investigation.
 
-| Component | Research Description |
+## 2. Documented Modules
+
+The following modules were identified in the Init_gr2 v2.0 terminal interface:
+
+| **Module** | **Displayed Description** |
 |---|---|
-| Network Analysis | Network-related analysis module |
-| Static Code Analysis | Static examination of code |
-| Quarantine Vault | Intended isolation area for suspicious files |
-| BotSimulator | Simulation of fictitious agents |
-| System Information | System information interface |
+| Data Exfiltration Tool | Data Exfiltration Tool |
+| Vulnerability Assessment Framework | Vulnerability Assessment Framework |
+| Social Engineering Attack | Social Engineering Attack |
+| Post-Exploitation Toolkit | Post-Exploitation Toolkit |
+| Custom Script Execution Environment | Custom Script Execution Environment |
+| Reporting and Analysis Dashboard | Reporting and Analysis Dashboard |
+| Ransomware | Ransomware |
+| DDoS | DDoS |
+
+These entries represent options displayed in the documented prototype. Their actual implementation, operational behavior, and capabilities require independent verification.
 
 ## 3. Interface Structure
 
-The documented prototype included:
+The available screenshot documents the following interface characteristics:
 
 - Terminal-based interface.
-- Project banner and loading animation.
-- Module navigation menu.
-- Separate module entry points.
+- Init_gr2 ASCII banner.
+- Version identifier displayed as 2.0.
+- Module selection menu.
+- Numbered module options.
+- Individual module entry selection.
+- Terminal output associated with module initialization.
 
-The presence of a menu does not establish that every component was fully implemented.
+The screenshot also shows a startup message after selecting the Data Exfiltration Tool option.
 
-## 4. Security Considerations
+This output confirms that the interface displayed an initialization message, but does not independently establish that the advertised functionality was operational.
 
-Subsequent prototypes presented additional suspicious functionality.
+## 4. Additional Reported Capabilities
 
-These modifications require separate verification and must not be confused with the original Init_gr architecture.
+Additional capabilities reported during the investigation include:
 
-## 5. Architectural Integrity
-
-The investigation focuses on identifying structural differences, unexpected components, dependency changes, and possible security implications.
-
-## 6. Documentation Limitations
-
-This document represents the architecture currently identified in available research records. It is not a complete or verified technical specification.
-
-## 7. Current Status
-
-**Architecture documentation:** Preliminary  
-**Integrity assessment:** Ongoing  
-**Classification:** Malicious framework under defensive investigation  
-**Distribution:** Documentation Only
+-
