@@ -2,13 +2,13 @@
 
 ## 1. Overview
 
-The investigation examines Init_gr2, a modified framework derived from the original Init_gr security research tool.
+The investigation examines Init_gr2, a derived framework based on the original Init_gr security research tool.
 
-Init_gr2 is classified as a malicious framework under defensive investigation.
+Init_gr2 is classified as an untrusted research artifact under defensive investigation.
 
 ## 2. Investigation Areas
 
-| Area | Status |
+| **Area** | **Status** |
 |---|---|
 | Project Origin | Documented |
 | Development History | Documented |
@@ -20,6 +20,8 @@ Init_gr2 is classified as a malicious framework under defensive investigation.
 | Evidence Verification | Ongoing |
 | Risk Assessment | Preliminary |
 | Mitigation Measures | Documented |
+
+*Statuses reflect the current documentation and investigation progress. They do not imply that every technical finding has been independently verified.*
 
 ## 3. Confirmed Documentation
 
@@ -36,18 +38,20 @@ The public repository currently includes documentation covering:
 ## 4. Outstanding Work
 
 - Complete the comparison between Init_gr and Init_gr2.
-- Verify documented structural modifications.
+- Verify documented structural differences.
 - Review dependency changes.
 - Classify individual technical findings.
 - Update the evidence log as findings are verified.
 
 ## 5. Research Limitations
 
-No suspected capability should be described as confirmed without supporting evidence.
+No suspected capability or behavior should be described as confirmed without supporting evidence.
+
+The absence of documented findings does not establish that a component is safe or harmless.
 
 ## 6. Current Status
 
 **Investigation:** Ongoing  
 **Documentation:** In Progress  
-**Framework Classification:** Malicious — Under Defensive Investigation  
+**Artifact Classification:** Untrusted — Under Investigation  
 **Public Distribution:** Documentation Only
