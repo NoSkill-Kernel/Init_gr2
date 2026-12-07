@@ -1,3 +1,4 @@
+![Init_gr2 Banner](./init_gr2_banner.png)
 # Init_gr2
 ### Cybersecurity Framework Research Project
 
