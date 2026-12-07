@@ -1,0 +1,14 @@
+blank_issues_enabled: false
+
+contact_links:
+  - name: Project Documentation
+    url: https://github.com/NoSkill-Kernel/Init_gr2/tree/main/docs
+    about: Read the official technical documentation before opening an issue.
+
+  - name: Security Policy
+    url: https://github.com/NoSkill-Kernel/Init_gr2/blob/main/SECURITY.md
+    about: Review the security policy before reporting security concerns.
+
+  - name: Contribution Guidelines
+    url: https://github.com/NoSkill-Kernel/Init_gr2/blob/main/CONTRIBUTING.md
+    about: Review the project's contribution requirements.
