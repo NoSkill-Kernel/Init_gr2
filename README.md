@@ -1,4 +1,9 @@
-![Init_gr2 Banner](./init_gr2_banner.png)
+![Init_gr2 Banner](./init_gr2_banner.png) 
+<p align="center">
+  <img src="https://img.shields.io/badge/Version-1.0.0-red?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Status-Under%20Investigation-orange?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Distribution-Documentation%20Only-white?style=for-the-badge">
+</p>
 # Init_gr2
 ### Cybersecurity Framework Research Project
 
@@ -28,7 +33,19 @@ The executable framework and its source code are not publicly distributed.
 
 **Status:** Under Research  
 **Distribution:** Restricted  
-**Origin:** Init_gr
+**Origin:** Init_gr 
+
+ ## Official Release
+
+**Current Version:** v1.0.0
+
+The initial public documentation release of Init_gr2 is available.
+
+- [View Release v1.0.0](../../releases/tag/v1.0.0)
+
+This release contains documentation only. No source code, executables, or potentially malicious samples are distributed.
+
+
 
 ## Author
 
