@@ -42,4 +42,4 @@ This repository is documentation-only. Sensitive artifacts, credentials, executa
 
 **Scope:** Defined  
 **Investigation:** Ongoing  
-**Distribution:** Restricted
+**Distribution:** Documentation Only
