@@ -31,9 +31,9 @@ The executable framework and its source code are not publicly distributed.
 
 ## Development Status
 
-**Status:** Under Research  
-**Distribution:** Restricted  
-**Origin:** Init_gr 
+**Status:** Under Investigation  
+**Distribution:** Documentation Only  
+**Origin:** Init_gr
 
  ## Official Release
 
