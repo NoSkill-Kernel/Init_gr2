@@ -32,4 +32,4 @@ All research findings must distinguish verified evidence from assumptions and un
 
 **Investigation:** Ongoing  
 **Classification:** Preliminary  
-**Distribution:** Restricted
+**Distribution:** Documentation Only
