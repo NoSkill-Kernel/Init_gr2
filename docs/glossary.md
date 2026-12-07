@@ -6,45 +6,45 @@ This glossary defines technical terms used throughout the Init_gr2 research docu
 
 ## 2. General Terms
 
-| Term | Definition |
+| **Term** | **Definition** |
 |---|---|
-| Init_gr | Original research framework from which Init_gr2 was derived. |
-| Init_gr2 | Modified framework currently under defensive investigation. |
+| Init_gr | Original research framework used as the reference for Init_gr2. |
+| Init_gr2 | Derived research artifact currently under defensive investigation. |
 | Framework | A structured collection of components designed to support specific tasks. |
 | Module | An individual component within a framework. |
 | Prototype | An early implementation used to evaluate a concept. |
-| Mutation | A modification introduced into an existing codebase. |
+| Mutation | A modification introduced into an existing codebase. A mutation does not, by itself, establish malicious intent. |
 
 ## 3. Security Terms
 
-| Term | Definition |
+| **Term** | **Definition** |
 |---|---|
 | Malware | Software designed to perform harmful or unauthorized activities. |
-| Botnet | A network of compromised devices controlled by an external operator. |
+| Botnet | A network of compromised devices coordinated by an external operator. |
 | RAT | Remote Access Trojan, a type of malware that enables unauthorized remote access. |
-| Persistence | A mechanism that allows software to remain active across system restarts or sessions. |
+| Persistence | A mechanism that allows software to maintain access or execution across system restarts or sessions. |
 | Exfiltration | Unauthorized transfer of data out of a system. |
-| Lateral Movement | Movement between systems within an environment after an initial compromise. |
-| Ransomware | Malware that denies access to data or systems, commonly through encryption. |
+| Lateral Movement | Activity involving movement between systems within an environment after an initial compromise. |
+| Ransomware | Malware that restricts access to data or systems, commonly by encrypting data. |
 
 ## 4. Research Terms
 
-| Term | Definition |
+| **Term** | **Definition** |
 |---|---|
 | Static Analysis | Examination of software without executing it. |
-| Behavioral Analysis | Study of software behavior under controlled conditions. |
-| Code Integrity | Assurance that code has not been unexpectedly modified. |
-| SHA-256 | Cryptographic hash function used to calculate file fingerprints. |
+| Behavioral Analysis | Study of software behavior using controlled observations or previously collected evidence. |
+| Code Integrity | The extent to which code remains unchanged from a trusted reference. |
+| SHA-256 | A cryptographic hash function that produces a 256-bit digest, commonly used for integrity verification. |
 | Evidence | Information that supports or contradicts a research observation. |
-| Risk Assessment | Evaluation of potential security risks. |
+| Risk Assessment | Evaluation of potential security risks and their possible impacts. |
 | Mitigation | Measures intended to reduce security risks. |
 
 ## 5. Evidence Classification
 
-- **Verified:** Supported by sufficient evidence.
-- **Suspected:** Indicates a possible security concern.
+- **Verified:** Supported by sufficient and documented evidence.
+- **Suspected:** Indicates a possible security concern that has not been fully confirmed.
 - **Unconfirmed:** Requires additional investigation.
-- **Dismissed:** Not supported after investigation.
+- **Dismissed:** Not supported after examination of the available evidence.
 
 ## 6. Documentation Status
 
