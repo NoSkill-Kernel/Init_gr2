@@ -18,20 +18,37 @@ It serves as the reference for understanding the framework's initial structure, 
 **Classification:** Untrusted Research Artifact — Under Defensive Investigation  
 **Role:** Subject of Security Research
 
-Init_gr2 is a framework derived from Init_gr that is currently undergoing defensive investigation.
+Init_gr2 is a framework derived from Init_gr that underwent subsequent modifications.
 
-Potentially malicious modifications and functionality have been identified as areas of concern. Their capabilities and implications require verification through documented evidence.
+The documented prototype displayed several security-related modules, including:
 
-The artifact is treated as untrusted throughout the investigation.
+- Data Exfiltration Tool.
+- Vulnerability Assessment Framework.
+- Social Engineering Attack.
+- Post-Exploitation Toolkit.
+- Custom Script Execution Environment.
+- Reporting and Analysis Dashboard.
+- Ransomware.
+- DDoS.
+
+Additional capabilities were reportedly introduced in subsequent modifications:
+
+- Remote Access Trojan (RAT).
+- Lateral Movement.
+- Botnet functionality.
+- Custom Exploits.
+
+These capabilities are subjects of defensive investigation. Their implementation and operational behavior must be assessed independently.
 
 ## 4. Relationship Between Projects
 
 The relationship is defined as follows:
 
 - Init_gr is the original project.
-- Init_gr2 is the derived framework under investigation.
+- Init_gr2 is the derived framework.
 - Init_gr provides the historical reference for comparison.
 - Init_gr2 is the subject of the security investigation.
+- Subsequent modifications are documented separately from the initial prototype.
 
 ## 5. Research Focus
 
@@ -48,20 +65,6 @@ The investigation focuses on:
 
 The classification of Init_gr2 as an untrusted research artifact reflects its current security status.
 
-This classification does not establish that every component is malicious.
+This classification does not establish that every reported capability is fully implemented or operational.
 
-Individual capabilities and behaviors must be verified through documented evidence before being presented as confirmed findings.
-
-## 7. Distribution Policy
-
-The public repository contains documentation only.
-
-Private source code, executable artifacts, potentially malicious samples, and sensitive investigation materials are excluded from public distribution.
-
-## 8. Current Status
-
-**Original Project:** Init_gr  
-**Investigated Framework:** Init_gr2  
-**Research Type:** Defensive Cybersecurity Research  
-**Artifact Classification:** Untrusted — Under Investigation  
-**Public Distribution:** Documentation Only
+Individual capabilities and behaviors must be verified through documented evidence before being presented as confirmed findings
