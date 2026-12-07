@@ -7,12 +7,15 @@ This document records evidence collected during the defensive investigation of I
 ## 2. Evidence Handling
 
 Every observation must be documented with:
-- Evidence ID
-- Date of observation
-- Evidence description
-- Source or file reference
-- Verification status
-- Research notes
+
+- Evidence ID.
+- Date of observation.
+- Evidence description.
+- Source or file reference.
+- Provenance information.
+- Integrity verification status.
+- Verification status.
+- Research notes.
 
 ## 3. Evidence Classification
 
@@ -37,4 +40,4 @@ Do not upload executable samples, credentials, private data, or potentially mali
 
 **Evidence records:** Pending  
 **Investigation:** Ongoing  
-**Distribution:** Restricted
+**Distribution:** Documentation Only
