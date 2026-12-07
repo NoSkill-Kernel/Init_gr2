@@ -24,7 +24,7 @@ Explain the reason for this contribution and provide relevant references when ap
 - [ ] No credentials, secrets, or personal information are included.
 - [ ] No malware samples or executable components are attached.
 - [ ] Changes comply with the project's contribution guidelines.
-- [ ] This pull request contains documentation only. This pull request contains documentation only.
+- [ ] This pull request contains documentation only.
 
 ## Security Considerations
 
