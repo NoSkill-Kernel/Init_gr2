@@ -7,7 +7,7 @@ This document establishes the classification, origin, and research relationship 
 ## 2. Original Project — Init_gr
 
 **Classification:** Original Security Research Tool  
-**Role:** Source project and historical reference
+**Role:** Source Project and Historical Reference
 
 Init_gr is the original cybersecurity research tool from which Init_gr2 was derived.
 
@@ -15,19 +15,21 @@ It serves as the reference for understanding the framework's initial structure, 
 
 ## 3. Derived Project — Init_gr2
 
-**Classification:** Malicious Framework — Under Defensive Investigation  
-**Role:** Subject of security research
+**Classification:** Untrusted Research Artifact — Under Defensive Investigation  
+**Role:** Subject of Security Research
 
-Init_gr2 is a framework derived from Init_gr that underwent significant modifications, including potentially malicious functionality.
+Init_gr2 is a framework derived from Init_gr that is currently undergoing defensive investigation.
 
-It is treated as an untrusted artifact and is the primary subject of the current defensive investigation.
+Potentially malicious modifications and functionality have been identified as areas of concern. Their capabilities and implications require verification through documented evidence.
+
+The artifact is treated as untrusted throughout the investigation.
 
 ## 4. Relationship Between Projects
 
 The relationship is defined as follows:
 
 - Init_gr is the original project.
-- Init_gr2 is the derived and modified framework.
+- Init_gr2 is the derived framework under investigation.
 - Init_gr provides the historical reference for comparison.
 - Init_gr2 is the subject of the security investigation.
 
@@ -40,21 +42,26 @@ The investigation focuses on:
 - Evaluating code integrity.
 - Recording security implications.
 - Preserving evidence.
-- Establishing verified findings.
+- Establishing findings supported by documented evidence.
 
 ## 6. Classification Limitations
 
-The classification of Init_gr2 as a malicious framework describes the project's current research designation.
+The classification of Init_gr2 as an untrusted research artifact reflects its current security status.
 
-Individual capabilities and behaviors must still be verified through documented evidence before being presented as confirmed findings.
+This classification does not establish that every component is malicious.
+
+Individual capabilities and behaviors must be verified through documented evidence before being presented as confirmed findings.
 
 ## 7. Distribution Policy
 
-Neither private source code nor potentially malicious executable artifacts will be published in this repository.
+The public repository contains documentation only.
+
+Private source code, executable artifacts, potentially malicious samples, and sensitive investigation materials are excluded from public distribution.
 
 ## 8. Current Status
 
-**Original project:** Init_gr  
-**Investigated framework:** Init_gr2  
-**Research type:** Defensive cybersecurity research  
-**Distribution:** Restricted
+**Original Project:** Init_gr  
+**Investigated Framework:** Init_gr2  
+**Research Type:** Defensive Cybersecurity Research  
+**Artifact Classification:** Untrusted — Under Investigation  
+**Public Distribution:** Documentation Only
