@@ -9,7 +9,7 @@ This document records the preventive and defensive measures adopted during the I
 - Treat all unverified components as untrusted.
 - Keep suspicious artifacts separate from production systems.
 - Avoid executing unverified files.
-- Preserve original copies for research integrity.
+- Preserve original copies in a protected, read-only location whenever possible. 
 
 ## 3. Integrity Protection
 
@@ -46,4 +46,4 @@ If unexpected or potentially malicious behavior is identified:
 
 **Preventive measures:** Documented  
 **Investigation:** Ongoing  
-**Distribution:** Restricted
+**Distribution:** Documentation Only
