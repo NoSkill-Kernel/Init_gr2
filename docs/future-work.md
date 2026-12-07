@@ -34,15 +34,21 @@ This document defines the future research activities planned for the defensive i
 - Record verification status.
 - Preserve research records.
 
-## 3. Documentation Improvements
+3. Documentation Improvements
 
 Future documentation may include:
 
-- Verified technical findings.
-- Updated architecture records.
-- Detailed version comparisons.
-- Revised risk assessments.
-- Investigation progress reports.
+Verified technical findings.
+
+Updated architecture records.
+
+Detailed version comparisons.
+
+Revised risk assessments.
+
+Investigation progress reports.
+
+Additional records of reported capabilities and their verification status.
 
 ## 4. Research Constraints
 
@@ -60,9 +66,9 @@ The initial investigation phase may be considered complete when:
 - Findings have appropriate verification classifications.
 - Public documentation has been reviewed for sensitive information.
 
-## 6. Current Status
+6. Current Status
 
-**Future research:** Planned  
-**Investigation:** Ongoing  
-**Documentation:** Initial phase completed  
-**Distribution:** Documentation Only
+Future Research: Planned
+Investigation: Ongoing
+Documentation: Under Review
+Distribution: Documentation Only
