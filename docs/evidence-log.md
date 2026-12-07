@@ -6,7 +6,7 @@ This document records evidence collected during the defensive investigation of I
 
 ## 2. Evidence Handling
 
-Every observation must be documented with:
+Every evidence record should include:
 
 - Evidence ID.
 - Date of observation.
@@ -17,27 +17,29 @@ Every observation must be documented with:
 - Verification status.
 - Research notes.
 
+Original evidence must be preserved without modification.
+
 ## 3. Evidence Classification
 
-| Classification | Meaning |
+| **Classification** | **Meaning** |
 |---|---|
-| Verified | Supported by reproducible evidence |
-| Suspected | Indicates a possible security concern |
-| Unconfirmed | Requires additional investigation |
-| Dismissed | Investigated and not supported by evidence |
+| Verified | Directly supported by available evidence. |
+| Reported | Described during the investigation but not independently verified. |
+| Suspected | Indicates a possible security concern. |
+| Unconfirmed | Requires additional investigation. |
+| Dismissed | Investigated and not supported by available evidence. |
 
 ## 4. Evidence Records
 
-No individual evidence records have been published yet.
+### E-001 — Init_gr2 v2.0 Terminal Interface
 
-## 5. Integrity and Preservation
+**Evidence Type:** Screenshot  
+**Subject:** Init_gr2 v2.0  
+**Description:** Terminal screenshot displaying the Init_gr2 banner, version identifier, and numbered module selection menu.
 
-Original research artifacts should remain preserved and unmodified. Record cryptographic hashes when appropriate.
+**Visually Identified Modules:**
 
-Do not upload executable samples, credentials, private data, or potentially malicious source code to this public repository.
-
-## 6. Current Status
-
-**Evidence records:** Pending  
-**Investigation:** Ongoing  
-**Distribution:** Documentation Only
+- Data Exfiltration Tool.
+- Vulnerability Assessment Framework.
+- Social Engineering Attack.
+- Post
