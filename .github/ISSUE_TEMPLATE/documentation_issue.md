@@ -27,3 +27,4 @@ Include relevant references or supporting information.
 - [ ] I checked that this issue has not already been reported.
 - [ ] I have not included credentials or sensitive information.
 - [ ] This report concerns project documentation.
+- [ ] I have not attached executable files, malware samples, or potentially malicious payloads.
