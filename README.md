@@ -41,7 +41,7 @@ The executable framework and its source code are not publicly distributed.
 
 The initial public documentation release of Init_gr2 is available.
 
-- [View Release v1.0.0](../../releases/tag/v1.0.0)
+- [View Release v1.0.0](https://github.com/NoSkill-Kernel/Init_gr2/releases/tag/v1.0.0)
 
 This release contains documentation only. No source code, executables, or potentially malicious samples are distributed.
 
