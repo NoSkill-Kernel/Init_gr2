@@ -13,15 +13,26 @@ Init_gr2 is classified as an untrusted research artifact under defensive investi
 | Project Origin | Documented |
 | Development History | Documented |
 | Architecture | Preliminary |
+| Initial v2.0 Modules | Identified |
+| Subsequent Modifications | Reported |
+| Data Exfiltration | Under Investigation |
+| Vulnerability Assessment | Under Investigation |
+| Social Engineering | Under Investigation |
+| Post-Exploitation | Under Investigation |
+| Ransomware | Under Investigation |
+| DDoS | Under Investigation |
+| RAT | Under Investigation |
+| Botnet | Under Investigation |
+| Lateral Movement | Under Investigation |
+| Custom Exploits | Under Investigation |
 | Code Integrity | Under Investigation |
 | Dependency Review | Pending |
 | Static Analysis | Under Investigation |
-| Technical Observations | Ongoing |
 | Evidence Verification | Ongoing |
 | Risk Assessment | Preliminary |
 | Mitigation Measures | Documented |
 
-*Statuses reflect the current documentation and investigation progress. They do not imply that every technical finding has been independently verified.*
+*Statuses reflect the current documentation and investigation progress. They do not imply that every technical capability has been independently verified.*
 
 ## 3. Confirmed Documentation
 
@@ -34,12 +45,15 @@ The public repository currently includes documentation covering:
 - Risk assessment.
 - Mitigation measures.
 - Technical observations.
+- Initial v2.0 interface evidence.
 
 ## 4. Outstanding Work
 
 - Complete the comparison between Init_gr and Init_gr2.
 - Verify documented structural differences.
 - Review dependency changes.
+- Investigate the implementation of documented modules.
+- Examine subsequently reported capabilities.
 - Classify individual technical findings.
 - Update the evidence log as findings are verified.
 
@@ -47,11 +61,4 @@ The public repository currently includes documentation covering:
 
 No suspected capability or behavior should be described as confirmed without supporting evidence.
 
-The absence of documented findings does not establish that a component is safe or harmless.
-
-## 6. Current Status
-
-**Investigation:** Ongoing  
-**Documentation:** In Progress  
-**Artifact Classification:** Untrusted — Under Investigation  
-**Public Distribution:** Documentation Only
+The presence of a module
