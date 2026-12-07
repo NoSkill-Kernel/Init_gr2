@@ -2,18 +2,18 @@
 
 ## 1. Introduction
 
-This document defines the methodology used to investigate the structural modifications and potentially malicious mutations identified in the Init_gr2 framework.
+This document defines the methodology used to investigate structural modifications and potentially malicious mutations identified in the Init_gr2 framework.
 
 ## 2. Research Principles
 
 The investigation follows these principles:
 
-- Integrity preservation
-- Controlled analysis
-- Reproducibility
-- Technical documentation
-- Responsible disclosure
-- Defensive research
+- Integrity preservation.
+- Controlled analysis.
+- Reproducibility.
+- Technical documentation.
+- Responsible disclosure.
+- Defensive research.
 
 ## 3. Research Phases
 
@@ -31,7 +31,9 @@ Examine source code structure, dependencies, imports, and suspicious modificatio
 
 ### Phase 4 — Behavioral Assessment
 
-Document previously observed behaviors and assess potential security implications using safe, isolated research methods.
+Review previously collected observations and available evidence to assess potential security implications.
+
+Behavioral conclusions must distinguish directly observed behavior from inferred or unverified characteristics.
 
 ### Phase 5 — Findings Documentation
 
@@ -42,22 +44,25 @@ Record observations, supporting evidence, limitations, and conclusions.
 - Treat all unverified components as untrusted.
 - Avoid execution on production systems.
 - Do not expose sensitive information.
-- Keep research artifacts private.
-- Do not distribute potentially malicious components.
+- Keep potentially malicious research artifacts private and isolated.
+- Do not distribute unverified executable components.
 
 ## 5. Research Documentation
 
 Each finding should include:
 
-- Finding identifier
-- Description
-- Evidence
-- Potential impact
-- Analysis status
-- Conclusion
+- Finding identifier.
+- Description.
+- Supporting evidence.
+- Potential impact.
+- Analysis status.
+- Limitations.
+- Conclusion.
+
+Findings must distinguish verified facts, suspected behavior, and unknown characteristics.
 
 ## 6. Research Status
 
-The methodology is intended to support ongoing defensive investigation of Init_gr2.
+This methodology supports the ongoing defensive investigation of Init_gr2.
 
-**Status:** Under Research.
+**Status:** Under Investigation.
