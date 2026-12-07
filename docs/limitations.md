@@ -9,33 +9,18 @@ This document describes the limitations affecting the defensive investigation of
 - Not all observed modifications have been independently verified.
 - Some historical development records may be incomplete.
 - Suspicious structures do not automatically establish malicious intent.
-- Findings depend on the availability and integrity of preserved artifacts.
+- Findings depend on the availability, provenance, and integrity of preserved artifacts.
+- Conclusions are limited to the evidence and records currently available.
 
 ## 3. Technical Limitations
 
-- Static analysis cannot establish every runtime behavior.
-- Dependency information may be incomplete.
+- Static analysis cannot establish every possible runtime behavior.
+- Dependency information may be incomplete or outdated.
 - Differences between versions require careful verification.
-- Results may vary depending on the analysis environment.
+- Analysis results may vary depending on the environment, tools, and available evidence.
+- Unobserved behavior cannot be treated as confirmed or ruled out.
 
 ## 4. Research Constraints
 
 - Unverified components are treated as untrusted.
-- Potentially malicious artifacts are not executed on production systems.
-- The public repository does not distribute executable samples or private source code.
-- Analysis is restricted to defensive and authorized research.
-
-## 5. Interpretation of Findings
-
-All conclusions must distinguish:
-
-- Verified facts.
-- Suspected behavior.
-- Preliminary observations.
-- Unresolved questions.
-
-## 6. Current Status
-
-**Limitations:** Documented  
-**Investigation:** Ongoing  
-**Distribution:** Documentation Only
+- Potentially malicious artifacts are not executed on
