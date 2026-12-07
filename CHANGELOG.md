@@ -26,3 +26,4 @@ All notable changes to Init_gr2 are documented in this file.
 - Internal link verification.
 - Evidence and findings consistency review.
 - Further defensive research documentation.
+- Verification status consistency review.
