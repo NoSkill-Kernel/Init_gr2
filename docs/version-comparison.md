@@ -6,14 +6,13 @@ This document establishes a comparison record between the original Init_gr frame
 
 ## 2. Comparison Areas
 
-| Area | Init_gr | Init_gr2 |
-|---|---|---|
-| Origin | Original framework | Derived framework |
-| Architecture | Original structure | Modified structure |
-| Dependencies | Original dependency set | Requires verification |
-| Code Integrity | Reference version | Under investigation |
-| Security Classification | Original research project | Untrusted artifact |
-| Distribution | Restricted | Restricted |
+Area	Init_gr	Init_gr2
+Origin	Original framework	Derived framework
+Architecture	Original structure	Structural changes under investigation
+Dependencies	Original dependency set	Requires verification
+Code Integrity	Reference version	Under investigation
+Security Classification	Original research project	Untrusted research artifact
+Distribution	Not established	Documentation Only
 
 ## 3. Structural Differences
 
@@ -50,4 +49,4 @@ A complete comparison has not yet been published. All unverified differences rem
 **Comparison:** In Progress  
 **Reference:** Init_gr  
 **Subject:** Init_gr2  
-**Distribution:** Restricted
+**Distribution:** Documentation Only
