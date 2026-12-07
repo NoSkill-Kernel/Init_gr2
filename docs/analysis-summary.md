@@ -4,7 +4,7 @@
 
 Init_gr2 is a modified framework derived from Init_gr, the original cybersecurity research tool.
 
-Following significant structural changes and the identification of potentially malicious functionality, Init_gr2 was classified as a malicious framework under defensive investigation.
+Following significant structural changes and the identification of potentially malicious functionality, Init_gr2 was classified as an untrusted framework under defensive investigation.
 
 ## 2. Research Objectives
 
@@ -19,7 +19,7 @@ The investigation aims to:
 
 ## 3. Main Research Areas
 
-| Area | Current Status |
+| **Area** | **Current Status** |
 |---|---|
 | Project Origin | Documented |
 | Architecture | Preliminary |
@@ -31,9 +31,11 @@ The investigation aims to:
 
 ## 4. Security Classification
 
-Init_gr2 is treated as an untrusted framework.
+Init_gr2 is treated as an untrusted research artifact.
 
 Its individual capabilities must be independently verified before being described as confirmed behavior.
+
+Reported functionality and visible interface entries do not independently establish operational capabilities.
 
 ## 5. Research Approach
 
@@ -50,5 +52,5 @@ Private source code, executable samples, credentials, and sensitive artifacts ar
 The investigation remains ongoing. Additional evidence and technical verification are required before definitive conclusions can be established.
 
 **Research Status:** Ongoing  
-**Classification:** Malicious Framework — Under Defensive Investigation  
+**Classification:** Untrusted Framework — Under Defensive Investigation  
 **Distribution:** Documentation Only
