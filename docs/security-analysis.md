@@ -6,7 +6,7 @@ This document describes the security research approach applied to the Init_gr2 f
 
 ## 2. Identified Concerns
 
-During development and subsequent examination, the framework presented:
+During development and subsequent examination, the following concerns were identified:
 
 - Unexpected structural modifications.
 - Potentially malicious code mutations.
