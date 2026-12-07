@@ -41,8 +41,19 @@ The screenshot also shows a startup message after selecting the Data Exfiltratio
 
 This output confirms that the interface displayed an initialization message, but does not independently establish that the advertised functionality was operational.
 
-## 4. Additional Reported Capabilities
+## 4. Subsequent Functional Additions
 
-Additional capabilities reported during the investigation include:
+Following the initial documented prototype, additional capabilities were introduced into Init_gr2.
 
--
+The reported additions include:
+
+| **Capability** | **Description** |
+|---|---|
+| RAT | Remote Access Trojan functionality. |
+| Lateral Movement | Capability associated with movement between compromised systems. |
+| Botnet | Reported botnet-related functionality. |
+| Custom Exploits | Reported custom exploitation capabilities. |
+
+These additions represent subsequent modifications to the framework and are documented separately from the initial v2.0 interface.
+
+Their implementation, operational behavior, and technical characteristics remain subject to defensive investigation.
